@@ -1,0 +1,114 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Wall.proto"
+
+WorldInfo {
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation 0.17246570869749137 -0.847585464437315 -0.5018510334731345 5.512762520396137
+  position -2.398318251822289 -1.0961946123889146 1.8091238752945336
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Floor {
+  size 1 1
+}
+Wall {
+  translation 0.510194 0 0.019902
+  rotation 0 1 0 1.5804990530638128
+  size 0.1 1 0.01
+}
+Wall {
+  translation 0.01 0.5 -0.03
+  rotation 0 1 0 0
+  name "wall(4)"
+  size 1 0.01 0.1
+}
+Wall {
+  translation 0 -0.5 -0.02
+  rotation 0 1 0 0
+  name "wall(1)"
+  size 1 0.02 0.09
+}
+Wall {
+  translation -0.51 -0.00999988 -0.02
+  rotation 0 0 1 1.5707996938995747
+  name "wall(2)"
+  size 1 0.02 0.09
+}
+WoodenBox {
+  translation 0.38662244307589333 -0.3146532528781293 0.049960760000000014
+  rotation 1.4972667807254965e-11 -3.043298101331831e-13 1 4.235922583264551e-06
+  size 0.1 0.1 0.1
+  mass 0.2
+}
+E-puck {
+  hidden position_0_0 -1.5357872911434305e-08
+  hidden position_0_1 -1.5357871419041658e-08
+  hidden rotation_1 0 1 0 0.43769265543227837
+  hidden rotation_2 0 -1 0 5.878415354377175
+  translation 0.2652447559614171 0.26982604087252604 -3.198099789192971e-05
+  rotation 3.7148601245628063e-09 2.3225888744675976e-09 1 0.6010280905037504
+  controller "EPuckGoForward"
+}
+WoodenBox {
+  translation -0.355183 0.118974 0.05
+  name "wooden box(2)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.378988 0.208342 0.05
+  name "wooden box(1)"
+  size 0.1 0.1 0.1
+}
+Solid {
+  translation -157.10218670525293 0 0.04999835631872363
+  rotation 0 -1 0 1.4073196411254132
+  children [
+    DEF BALL_GEOMETRY Shape {
+      appearance PBRAppearance {
+        roughness 1
+        metalness 0
+      }
+      geometry Sphere {
+        radius 0.05
+        subdivision 2
+      }
+    }
+  ]
+  boundingObject USE BALL_GEOMETRY
+  physics Physics {
+    density 4
+  }
+  linearVelocity 0 0 1.3252311172764652e-16
+}
+Solid {
+  translation -2.42525 0.05 0.0967126376176177
+  rotation 0 1 0 0.6746109302418014
+  children [
+    Shape {
+      appearance PBRAppearance {
+        roughness 1
+        metalness 0
+      }
+      geometry Sphere {
+        radius 0.1
+      }
+    }
+  ]
+  name "solid(1)"
+  boundingObject Sphere {
+    radius 0.1
+  }
+  physics Physics {
+  }
+  linearVelocity 0 0 -2.9243482236508254e-09
+}

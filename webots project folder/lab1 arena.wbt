@@ -1,0 +1,59 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.20816056719938547 0.2599390259168147 -0.9429214607106191 1.4081395217017414
+  position -0.6771216856075358 3.684707599208127 1.7311300094842583
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  translation 0.218327 0.360277 4.44089e-16
+}
+Solid {
+  translation 7.935335893233167e-09 -0.00502401264775371 0.09996075999975607
+  rotation -5.40616999984204e-06 0.9999999999707816 -5.404649999842085e-06 -1.5707953071795862
+  children [
+    DEF BOX Shape {
+      appearance PBRAppearance {
+        baseColor 0.668132 0.112078 0.00650034
+        roughness 0.9
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.2 0.2
+      }
+    }
+  ]
+  boundingObject USE BOX
+  physics Physics {
+    density -1
+    mass 0.1
+  }
+}
+PointLight {
+  attenuation 0 0 1
+  location 0 0.3 0
+}
+E-puck {
+  hidden position_0_0 2486.84051534824
+  hidden position_0_1 2918.6391733143632
+  hidden linearVelocity_0 0.006144953971455272 -0.055575773131247314 1.2997409250386964e-08
+  hidden angularVelocity_0 0.00019563292384345513 3.3036064907145644e-05 0.09223486491979552
+  hidden rotation_1 0 -1 0 1.3008662948763121
+  hidden linearVelocity_1 0.005882051372327351 -0.05319319795033933 1.2151878351304582e-09
+  hidden angularVelocity_1 2.648311758434152 0.2929049724162842 0.09395737386256622
+  hidden rotation_2 0 0.9999999999999999 0 3.2411907830351083
+  hidden linearVelocity_2 0.006409314070316183 -0.05796021170288579 -7.521969635668587e-10
+  hidden angularVelocity_2 2.9092350283841726 0.3216495730269264 0.09422557369135967
+  translation 0.011391784316227352 0.19639789699255147 -6.429850791301456e-05
+  rotation -0.000696085787875617 -0.000650028262560236 0.9999995464638141 -1.4589453318953653
+}

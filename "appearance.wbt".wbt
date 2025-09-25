@@ -1,0 +1,173 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/OldSteel.proto"
+
+WorldInfo {
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation 0.39361871357591305 0.031174464354606263 -0.9187450468410955 2.996313051389032
+  position 1.311552177636877 0.22821372841641727 1.4090268589170982
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Floor {
+  size 1 1
+}
+WoodenBox {
+  translation 0.38662244307589333 -0.3146532528781293 0.049960760000000014
+  rotation -8.930583710030606e-12 1.5828199355702113e-12 1 4.235922583263729e-06
+  size 0.1 0.1 0.1
+  mass 0.2
+}
+E-puck {
+  hidden translation_1 0 0.026 0.02
+  hidden rotation_1 0 1 0 0.4376926400744079
+  hidden translation_2 0 -0.026 0.02
+  hidden rotation_2 0 -1 0 5.878415369735044
+  translation 0.26524475594012137 0.2698260408579246 -3.1980997892075425e-05
+  rotation 3.7192738731935133e-09 2.3083633945703905e-09 1 0.6010280905037491
+  controller "EPuckGoForward"
+}
+WoodenBox {
+  translation -0.355183 0.118974 0.05
+  name "wooden box(2)"
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.378988 0.208342 0.05
+  name "wooden box(1)"
+  size 0.1 0.1 0.1
+}
+Solid {
+  translation -157.10218670525293 0 0.04999835631872363
+  rotation 0 -1 0 1.4073196411254132
+  children [
+    DEF BALL_GEOMETRY Shape {
+      appearance PBRAppearance {
+        roughness 1
+        metalness 0
+      }
+      geometry Sphere {
+        radius 0.05
+        subdivision 2
+      }
+    }
+  ]
+  boundingObject USE BALL_GEOMETRY
+  physics Physics {
+    density 4
+  }
+}
+Solid {
+  translation 0 0.02 0.134189
+  rotation 0 0.9999999999999999 0 0.6746109302418014
+  children [
+    Shape {
+      appearance OldSteel {
+      }
+      geometry Sphere {
+        radius 0.1
+      }
+    }
+  ]
+  name "solid(1)"
+  boundingObject Sphere {
+    radius 0.1
+  }
+  physics Physics {
+  }
+}
+Solid {
+  translation 0 0.5 0.14
+  children [
+    DEF WALL_SHAPE Shape {
+      appearance PBRAppearance {
+        baseColor 0.0168002 0.198352 1
+        roughness 0.5
+        metalness 0
+      }
+      geometry Box {
+        size 1 0.05 0.3
+      }
+    }
+  ]
+  name "solid(2)"
+  boundingObject DEF WALL_SHAPE Shape {
+    geometry Box {
+      size 1 0.05 0.3
+    }
+  }
+}
+Solid {
+  translation 0 -0.5 0.14
+  children [
+    DEF WALL_SHAPE Shape {
+      appearance PBRAppearance {
+        baseColor 0.0168002 0.198352 1
+        roughness 0.5
+        metalness 0
+      }
+      geometry Box {
+        size 1 0.05 0.3
+      }
+    }
+  ]
+  name "solid(3)"
+  boundingObject DEF WALL_SHAPE Shape {
+    geometry Box {
+      size 1 0.05 0.3
+    }
+  }
+}
+Solid {
+  translation 0.5 0 0.14
+  rotation 0 0 1 1.5708003061004252
+  children [
+    DEF WALL_SHAPE Shape {
+      appearance PBRAppearance {
+        baseColor 0.0168002 0.198352 1
+        roughness 0.5
+        metalness 0
+      }
+      geometry Box {
+        size 1 0.05 0.3
+      }
+    }
+  ]
+  name "solid(4)"
+  boundingObject DEF WALL_SHAPE Shape {
+    geometry Box {
+      size 1 0.05 0.3
+    }
+  }
+}
+Solid {
+  translation -0.5 0 0.14
+  rotation 0.01157128232994075 0.014464102912425938 0.9998284328584477 1.5708003061004252
+  children [
+    DEF WALL_SHAPE Shape {
+      appearance PBRAppearance {
+        baseColor 0.0168002 0.198352 1
+        roughness 0.5
+        metalness 0
+      }
+      geometry Box {
+        size 1 0.05 0.3
+      }
+    }
+  ]
+  name "solid(5)"
+  boundingObject DEF WALL_SHAPE Shape {
+    geometry Box {
+      size 1 0.05 0.3
+    }
+  }
+}
